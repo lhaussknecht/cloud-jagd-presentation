@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Vom Revierbuch zur Cloud – Hegering Bonn</title>
+    <meta name="description" content="Vortrag: Sicherheit und Effizienz mit der Jagdgefährte-App." />
+    <meta name="author" content="Hegering Bonn" />
+
+    <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css" />
+    <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css" />
+    <link rel="stylesheet" href="src/styles/theme-jagd.css" />
+    <link rel="stylesheet" href="src/styles/print.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+        <!-- ====================================================== -->
+        <!-- 1. TITEL                                                -->
+        <!-- ====================================================== -->
+        <section class="slide-title">
+          <div class="meta">Hegering Bonn · Fachvortrag</div>
+          <div class="ornament"></div>
+          <h1>Vom Revierbuch zur Cloud</h1>
+          <h2>Sicherheit und Effizienz mit der „Jagdgefährte"-App.</h2>
+          <div class="ornament"></div>
+          <div class="meta byline">Louis Haußknecht  ·  12. Mai 2026</div>
+          <aside class="notes">
+            <strong>2 min · Begrüßung</strong>
+            <ul>
+              <li>Persönliche Begrüßung, Einordnung als Schießobmann</li>
+              <li>Heute: 60 min, davon ~10 min Diskussion</li>
+              <li>Versprechen: keine Verkaufsveranstaltung — ehrlicher Praxistest</li>
+              <li>Dreh: „Tradition trifft Technik" — wir verlieren nichts, wir gewinnen Zeit</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 2. HOOK                                                 -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Anstoß</div>
+          <h2>Zwei Werkzeuge, eine Aufgabe.</h2>
+          <div class="cols-2" style="margin-top: 0.8em;">
+            <div class="placeholder">
+              <div class="icon">📓</div>
+              <div>Foto: durchnässtes, unleserliches Schießbuch / Notizheft</div>
+              <div class="filename">assets/screenshots/hook-papier.jpg</div>
+            </div>
+            <div class="placeholder">
+              <div class="icon">📱</div>
+              <div>Screenshot: aufgeräumtes App-Dashboard mit Strecke &amp; Wetter</div>
+              <div class="filename">assets/screenshots/hook-dashboard.png</div>
+            </div>
+          </div>
+          <div class="thesis">
+            Wir verwalten Werte. Warum mit Werkzeugen aus dem letzten Jahrhundert?
+          </div>
+          <div class="slide-footer">Anstoß</div>
+          <aside class="notes">
+            <strong>2 min · Provokation</strong>
+            <ul>
+              <li>Bild links: jeder kennt das</li>
+              <li>Bild rechts: gleiche Information, andere Form</li>
+              <li>These vorlesen lassen — kurz Pause</li>
+              <li>Klar machen: es geht nicht um „cool", es geht um <em>Zeit, Sicherheit, Rechtsklarheit</em></li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 3. AGENDA                                               -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Agenda · 60 Minuten</div>
+          <h2>Drei Säulen.</h2>
+          <div class="cols-3" style="margin-top: 1em;">
+            <div class="card">
+              <div class="kicker">1</div>
+              <h3>Die App</h3>
+              <p class="text-small muted">Jagdgefährte / MyHunt — was sie kann, was sie kostet, wo sie an Grenzen stößt.</p>
+            </div>
+            <div class="card">
+              <div class="kicker brown">2</div>
+              <h3>Die Peripherie</h3>
+              <p class="text-small muted">Fallenmelder, Drohnen zur Kitzrettung, Wildkameras mit KI.</p>
+            </div>
+            <div class="card">
+              <div class="kicker gold">3</div>
+              <h3>Das Recht</h3>
+              <p class="text-small muted">Schießnachweis, Diwima, LJG-NRW 2025, Datenschutz.</p>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 1.2em;">
+            Am Ende: konkrete Schritte für unseren Hegering. Plus Diskussion.
+          </p>
+          <div class="slide-footer">Agenda</div>
+          <aside class="notes">
+            <strong>1 min · Roadmap</strong>
+            <ul>
+              <li>Klarmachen: heute <em>kein</em> Tutorial — wir bauen Verständnis auf</li>
+              <li>Hinweis: Fragen zwischendurch okay, aber Diskussion am Ende</li>
+              <li>Übergang: „Fangen wir bei der App selbst an."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- SEKTION 1: DIE APP                                      -->
+        <!-- ====================================================== -->
+        <section class="slide-section">
+          <div class="phase-num">Phase 1 · 25 Minuten</div>
+          <h1>Die App im Praxistest.</h1>
+          <p class="lead">Jagdgefährte heißt international MyHunt. Wer steckt dahinter — und was leistet sie wirklich im Revier?</p>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 4. WER STECKT DAHINTER                                  -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Hintergrund</div>
+          <h2>Wer steckt dahinter?</h2>
+          <div class="cols-2" style="margin-top: 0.6em;">
+            <div>
+              <ul>
+                <li><strong>Hunter &amp; Companion GmbH</strong>, München</li>
+                <li>Deutscher Anbieter — DSGVO, Server in DE / EU</li>
+                <li>Ursprünglich „Jagdgefährte", international rebrandet zu <strong>MyHunt</strong></li>
+                <li>Aktive Entwicklung: Versionen 4.10.x in 2025</li>
+              </ul>
+            </div>
+            <div class="card accent">
+              <h3>Warum das wichtig ist</h3>
+              <p class="text-small">
+                Bei US-Apps wie HuntStand greift potenziell der Patriot Act auf eure Reviergrenzen, Hochsitze und Strecken zu.<br>
+                Bei MyHunt: <em>deutsche Firma, deutsches Recht.</em>
+              </p>
+            </div>
+          </div>
+          <div class="slide-footer">Die App · Hintergrund</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Punkt: nicht irgendein Garagen-Startup, sondern eine etablierte Firma</li>
+              <li>Rebranding-Punkt nur kurz — manche kennen die App noch unter altem Namen</li>
+              <li>DSGVO-Argument schon hier verankern, kommt am Ende nochmal</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 5. MARKTPOSITION                                        -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Positionierung</div>
+          <h2>Drei Welten — drei Philosophien.</h2>
+          <div class="cols-3" style="margin-top: 0.6em;">
+            <div class="card success">
+              <h3>MyHunt</h3>
+              <p class="text-tiny muted"><em>„Mobile-First"</em></p>
+              <p class="text-small">Intuitiv, in 15 Min einsatzbereit. Fokus: das Revier in der Hosentasche.</p>
+            </div>
+            <div class="card">
+              <h3>Revierwelt</h3>
+              <p class="text-tiny muted"><em>„Das SAP der Jagd"</em></p>
+              <p class="text-small">Mächtig, modular — aber lernintensiv. Für Pächter mit Verwaltungs&shy;tiefe.</p>
+            </div>
+            <div class="card warning">
+              <h3>HuntStand</h3>
+              <p class="text-tiny muted"><em>„Big in the US"</em></p>
+              <p class="text-small">Stark im Karten&shy;material, aber US-Server, US-Wildarten, US-Gesetze.</p>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 1em;">
+            Empfehlung für den Einstieg: <strong style="color: var(--c-loden);">MyHunt</strong> — niedrige Hürde, deutscher Datenschutz.
+          </p>
+          <div class="slide-footer">Die App · Positionierung</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Wir vergleichen mit den zwei Hauptkonkurrenten</li>
+              <li>SAP-Vergleich: macht Profis schmunzeln, holt sie ab</li>
+              <li>HuntStand-Punkt: nicht abwerten, aber Datenschutz/Wildarten ehrlich nennen</li>
+              <li>Übergang: „Schauen wir uns MyHunt jetzt im Detail an — in vier Modulen."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 6. VIER MODULE ÜBERSICHT                                -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Funktionsumfang</div>
+          <h2>Vier Module — entlang des Jagdjahres.</h2>
+          <div class="cols-2" style="margin-top: 0.6em; gap: 0.8em;">
+            <div class="card">
+              <h3>① Karte &amp; Revier</h3>
+              <p class="text-small">Hybrid-Karten, POIs, Reviergrenzen, offline.</p>
+            </div>
+            <div class="card">
+              <h3>② Wind &amp; Wetter</h3>
+              <p class="text-small">Witterungskegel, Kanzelwahl, Scent Control.</p>
+            </div>
+            <div class="card">
+              <h3>③ Streckenbuch</h3>
+              <p class="text-small">Erfassung mit GPS, Fotos, Statistik, Export.</p>
+            </div>
+            <div class="card accent">
+              <h3>④ Drückjagd</h3>
+              <p class="text-small">Live-Tracking, Standkarten, Wildbergung — <em>der Sicherheits-Gewinn.</em></p>
+            </div>
+          </div>
+          <div class="slide-footer">Die App · Module</div>
+          <aside class="notes">
+            <strong>1 min · Roadmap der App</strong>
+            <ul>
+              <li>Reihenfolge ist nicht zufällig: vom Reviergang zur Drückjagd</li>
+              <li>Pointe: Modul 4 ist der „heimliche Star" — gleich erklären</li>
+              <li>Übergang: „Modul für Modul — anfangen mit der Karte."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 7. MODUL 1: KARTE & REVIER                              -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Modul ① · Karte &amp; Revier</div>
+          <h2>Das Revier in der Hosentasche.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li><strong>Hybrid-Karten:</strong> Satellit, topografisch, Vektor — umschaltbar</li>
+                <li><strong>Reviergrenzen:</strong> Import via KML / GPX <em>oder</em> manuell einzeichnen</li>
+                <li><strong>Offline-Modus:</strong> Kartenausschnitt vorab herunterladen</li>
+                <li><strong>POIs:</strong> Hochsitze, Kirrungen, Wildkameras, Fallen, Sammelpunkt</li>
+                <li>POI mit Foto + Notiz („Leiter morsch — reparieren")</li>
+              </ul>
+              <div class="card accent text-small" style="margin-top: 0.6em;">
+                <strong>Killer-Feature für die Eifel:</strong> Offline-Karten dort, wo's keinen Empfang gibt.
+              </div>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🗺️</div>
+              <div>Screenshot: Revierkarte mit Hochsitz-POIs &amp; Reviergrenze</div>
+              <div class="filename">assets/screenshots/modul-1-karte.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Modul 1</div>
+          <aside class="notes">
+            <strong>3 min</strong>
+            <ul>
+              <li>Konkret werden: „Wer von euch hat morsche Hochsitze, die keiner mehr findet?"</li>
+              <li>POI-Foto-Funktion: Wartungsmanagement ohne Excel</li>
+              <li>Offline = entscheidend, sonst nutzlos im Wald</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 8. MODUL 2: WIND & WETTER                               -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Modul ② · Wind &amp; Wetter</div>
+          <h2>Welche Kanzel geht heute?</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li><strong>Witterungskegel:</strong> aktuelle und prognostizierte Windrichtung pro Standort</li>
+                <li><strong>Scent Control:</strong> App zeigt vor dem Aufbruch, welche Kanzeln nutzbar sind</li>
+                <li>Lokale Wetterdaten — Mond, Sonnenauf-/-untergang, Druckverlauf</li>
+              </ul>
+              <blockquote class="text-small">
+                Vergrämen verhindert man <em>vor</em> dem Anstellen des Autos — nicht erst auf der Kanzel.
+              </blockquote>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🍃</div>
+              <div>Screenshot: Karte mit Wind-Kegeln an drei Hochsitzen</div>
+              <div class="filename">assets/screenshots/modul-2-wind.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Modul 2</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Spürbarer Mehrwert für Ansitzjäger</li>
+              <li>Kein Esoterik-Tool — kombiniert reale Wetterdaten mit Standort-Geometrie</li>
+              <li>Punkt: spart Frust und schont das Wild</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 9. MODUL 3: STRECKENBUCH                                -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Modul ③ · Streckenbuch</div>
+          <h2>Pflicht trifft Komfort.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Wildart, Geschlecht, Alter, Gewicht — strukturiert erfasst</li>
+                <li><strong>GPS-Anschuss-Punkt</strong> automatisch</li>
+                <li>Fotos direkt am Erlegerstück verknüpft</li>
+                <li>Auto-Statistik: Streckenentwicklung, Heatmaps, Mondphasen</li>
+                <li>Export als PDF / Excel — Aufbereitung für die Untere Jagdbehörde</li>
+              </ul>
+            </div>
+            <div>
+              <div class="placeholder" style="min-height: 200px;">
+                <div class="icon">📊</div>
+                <div>Screenshot: Strecken-Statistik mit Diagramm</div>
+                <div class="filename">assets/screenshots/modul-3-strecke.png</div>
+              </div>
+              <div class="card warning text-small" style="margin-top: 0.5em;">
+                <strong>Ehrlich:</strong> keine vollautomatische Schnittstelle zu Diwima oder Behörden&shy;systemen — Export bleibt manuell.
+              </div>
+            </div>
+          </div>
+          <div class="slide-footer">Modul 3</div>
+          <aside class="notes">
+            <strong>3 min</strong>
+            <ul>
+              <li>Pflicht-Argument: Streckenliste ist gesetzlich vorgegeben</li>
+              <li>Gewinn: Auswertung über Jahre — Abschussplanung wird datenbasiert</li>
+              <li>Schwäche offen ansprechen — das schafft Glaubwürdigkeit</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 10. MODUL 4: DRÜCKJAGD                                  -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Modul ④ · Drückjagd</div>
+          <h2>Der heimliche Star: Sicherheit.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li><strong>Digitale Standkarten</strong> — Schütze sieht seinen Stand auf dem Handy</li>
+                <li><strong>Live-Tracking</strong> der Hundeführer und Treiber (sofern Netz)</li>
+                <li><strong>Schusssektoren</strong> &amp; Gefahrenzonen markiert: Straßen, Häuser, Wege</li>
+                <li><strong>Wildbergung</strong>: Stück markieren → Berge-Team navigiert per GPS</li>
+              </ul>
+              <div class="card accent text-small" style="margin-top: 0.6em;">
+                <strong>Ich sehe, wo meine Nachbarn sind.</strong> — Kein Schuss in den blauen Dunst.
+              </div>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🎯</div>
+              <div>Screenshot: Drückjagd-Karte mit Ständen, Treibern, Hunden</div>
+              <div class="filename">assets/screenshots/modul-4-drueckjagd.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Modul 4</div>
+          <aside class="notes">
+            <strong>3 min · KERN-MODUL</strong>
+            <ul>
+              <li>Hier emotional werden — Sicherheit ist <em>kein Komfort-Thema</em></li>
+              <li>Anekdote vorbereiten (eigene Drückjagd-Erfahrung)</li>
+              <li>Wildbergung: Tierschutz + Hygiene (Wildbret schneller versorgt)</li>
+              <li>Übergang: „Wie sieht das in der Praxis aus? Drei Demos."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 11. LIVE-DEMO 1                                         -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Live-Demo · Szenario 1</div>
+          <h2>Reviergang: Hochsitz anlegen.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ol class="text-small" style="padding-left: 1.2em;">
+                <li>Standort öffnen → Karte erscheint</li>
+                <li>POI setzen → Kategorie „Hochsitz"</li>
+                <li>Foto aufnehmen → automatisch verknüpft</li>
+                <li>Notiz: „Zugang über Wirtschaftsweg, Leiter neu"</li>
+                <li>Wind-Layer einblenden → Hauptwind aus W</li>
+              </ol>
+              <p class="text-small muted" style="margin-top: 0.6em;">
+                Dauer in der Praxis: <strong>~30 Sekunden.</strong>
+              </p>
+            </div>
+            <div class="placeholder">
+              <div class="icon">📱</div>
+              <div>Spiegelung des Smartphones auf den Beamer<br>(während Live-Demo)</div>
+              <div class="filename">assets/screenshots/demo-1-poi.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Demo 1 · Reviergang</div>
+          <aside class="notes">
+            <strong>3 min · LIVE</strong>
+            <ul>
+              <li>Idealerweise live durchklicken — Smartphone via Kabel/AirPlay</li>
+              <li>Wenn keine Spiegelung möglich: Screenshot-Sequenz</li>
+              <li>Wichtig: <em>nicht hetzen</em> — die Einfachheit ist das Argument</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 12. LIVE-DEMO 2                                         -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Live-Demo · Szenario 2</div>
+          <h2>Schuss: Stück eintragen.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ol class="text-small" style="padding-left: 1.2em;">
+                <li>„Strecke" → „Neues Stück"</li>
+                <li>Wildart Reh, Geschlecht weiblich, Alter</li>
+                <li>Gewicht: 14 kg aufgebrochen</li>
+                <li>GPS-Punkt automatisch (Erleger-Position)</li>
+                <li>Foto, Wetter-Daten automatisch</li>
+                <li>Speichern → erscheint in Statistik</li>
+                <li>Export: PDF-Streckenliste für UJB</li>
+              </ol>
+            </div>
+            <div class="placeholder">
+              <div class="icon">📝</div>
+              <div>Screenshot-Sequenz: Eingabemaske → Statistik → PDF</div>
+              <div class="filename">assets/screenshots/demo-2-strecke.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Demo 2 · Schuss</div>
+          <aside class="notes">
+            <strong>3 min · LIVE</strong>
+            <ul>
+              <li>Pointe: gleiche Information wie im Papierbuch — aber dauerhaft auswertbar</li>
+              <li>PDF-Export zeigen — das ist es, was die UJB will</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 13. LIVE-DEMO 3                                         -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Live-Demo · Szenario 3</div>
+          <h2>Drückjagd: Standkarte verteilen.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ol class="text-small" style="padding-left: 1.2em;">
+                <li>Jagdleiter erstellt Drückjagd</li>
+                <li>Stände + Treiber + Hundeführer eingezeichnet</li>
+                <li>Schütze öffnet Einladung am Morgen</li>
+                <li>Stand wird auf seinem Handy markiert</li>
+                <li>Während der Jagd: Live-Positionen</li>
+                <li>Nach dem Schuss: Stück als „Gefunden" markieren</li>
+              </ol>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🐕</div>
+              <div>Screenshot: Live-Drückjagd-Übersicht mit bewegten Punkten</div>
+              <div class="filename">assets/screenshots/demo-3-drueckjagd.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Demo 3 · Drückjagd</div>
+          <aside class="notes">
+            <strong>3 min · LIVE</strong>
+            <ul>
+              <li>Hier den Sicherheitsgewinn nochmal explizit machen</li>
+              <li>Wer schon mal als Schütze die falsche Kanzel gesucht hat, weiß was das wert ist</li>
+              <li>Übergang: „Was kostet das Ganze?"</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 14. KOSTEN                                              -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Geschäftsmodell</div>
+          <h2>Was kostet das Ganze?</h2>
+          <table style="margin-top: 0.6em;">
+            <thead>
+              <tr>
+                <th>Modell</th>
+                <th>Kosten</th>
+                <th>Funktionen</th>
+                <th>Zielgruppe</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Basis (Free)</strong></td>
+                <td>kostenlos</td>
+                <td>Karte, Wetter, einfaches Tagebuch · werbefinanziert</td>
+                <td>Begehungsschein, Gastjäger</td>
+              </tr>
+              <tr>
+                <td><strong>Pro / Club</strong></td>
+                <td>~ 50–70 € / Jahr</td>
+                <td>Offline-Karten, Revierverwaltung, Druckfunktion, keine Werbung</td>
+                <td>Pächter, Jagdaufseher</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="card accent" style="margin-top: 0.8em;">
+            <h3>Kniff für den Hegering</h3>
+            <p class="text-small">
+              <strong>Nur der Pächter / Admin braucht die Pro-Version</strong>, um das Revier zu erstellen.
+              Mitjäger treten mit der kostenlosen App bei. — <em>Eintritts&shy;hürde nahe Null.</em>
+            </p>
+          </div>
+          <div class="slide-footer">Kosten</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Transparenz schafft Vertrauen</li>
+              <li>Den Kniff betonen: <em>einer zahlt, alle nutzen</em></li>
+              <li>50 € / Jahr ist weniger als ein Treffer auf dem Schießstand</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 15. STÄRKEN & SCHWÄCHEN                                 -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Ehrliche Bilanz</div>
+          <h2>Stärken &amp; Schwächen.</h2>
+          <div class="pro-contra" style="margin-top: 0.6em;">
+            <div class="pro">
+              <h3>Pro</h3>
+              <ul class="text-small">
+                <li>Beste Usability im Markt — flache Lernkurve</li>
+                <li>Starke Community-Features</li>
+                <li>Auf europäische Wildarten und Gesetze ausgelegt</li>
+                <li>DSGVO-Server in DE / EU</li>
+                <li>Kontinuierliche Updates</li>
+              </ul>
+            </div>
+            <div class="contra">
+              <h3>Contra</h3>
+              <ul class="text-small">
+                <li>Vereinzelt Sync-Probleme Web ↔ App in der Vergangenheit</li>
+                <li>Weniger administrative Tiefe als Revierwelt (kein Kassenbuch / Wildbret-Shop)</li>
+                <li>Akku-abhängig — <strong>Powerbank!</strong></li>
+                <li>Keine direkte Behördenschnittstelle</li>
+              </ul>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 0.8em;">
+            Fazit: Bestes „erstes Werkzeug" — wer mehr braucht, wechselt später.
+          </p>
+          <div class="slide-footer">Bilanz</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Ehrlichkeit ist hier wichtig — keine Hochglanz-Folie</li>
+              <li>Powerbank-Empfehlung konkret machen: 10.000 mAh, ~20 €</li>
+              <li>Übergang: „Aber MyHunt ist nicht alles. Schauen wir über den Tellerrand."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- SEKTION 2: PERIPHERIE                                   -->
+        <!-- ====================================================== -->
+        <section class="slide-section">
+          <div class="phase-num">Phase 2 · 15 Minuten</div>
+          <h1>Der Blick über den Tellerrand.</h1>
+          <p class="lead">Die App ist das Cockpit. Drumherum entsteht ein digitales Ökosystem aus Fallen, Drohnen und Kameras.</p>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 16. WETTBEWERBSVERGLEICH                                -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Marktüberblick</div>
+          <h2>Vier Wege im Vergleich.</h2>
+          <table style="margin-top: 0.5em;">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>MyHunt</th>
+                <th>Revierwelt</th>
+                <th>HuntStand</th>
+                <th>Revierbuch (Papier)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fokus</td>
+                <td>Usability, Praxis</td>
+                <td>Verwaltung, Finanzen</td>
+                <td>US-Karten</td>
+                <td>Tradition, Haptik</td>
+              </tr>
+              <tr>
+                <td>Lernkurve</td>
+                <td>flach (15 min)</td>
+                <td>steil (Tage)</td>
+                <td>mittel</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Drückjagd-Modul</td>
+                <td>sehr stark</td>
+                <td>sehr stark</td>
+                <td>US-fokussiert</td>
+                <td>statisch</td>
+              </tr>
+              <tr>
+                <td>Datenschutz</td>
+                <td>DE / EU</td>
+                <td>DE</td>
+                <td>USA (Patriot Act)</td>
+                <td>physisch</td>
+              </tr>
+              <tr>
+                <td>Kosten</td>
+                <td>~ 50 € / Jahr</td>
+                <td>modular</td>
+                <td>Abo</td>
+                <td>~ 10 € einmalig</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="slide-footer">Vergleich</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Tabelle nicht vorlesen — durchgehen lassen</li>
+              <li>Patriot-Act-Zeile betonen</li>
+              <li>Punkt: Papier hat seinen Platz, ergänzt aber digital</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 17. ÖKOSYSTEM                                           -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Das Ökosystem</div>
+          <h2>Die App ist das Cockpit.</h2>
+          <div class="placeholder" style="min-height: 380px; margin-top: 0.6em;">
+            <div class="icon">🎛️</div>
+            <div>Diagramm: Smartphone in der Mitte, drumherum Fallenmelder · Drohne · Wildkamera · Wetterstation · Behörden-Schnittstelle</div>
+            <div class="filename">assets/images/oekosystem-diagramm.svg</div>
+          </div>
+          <div class="slide-footer">Ökosystem</div>
+          <aside class="notes">
+            <strong>1 min</strong>
+            <ul>
+              <li>Bildlich-räumlich denken: Hub-and-Spoke</li>
+              <li>Punkt: nicht alles muss aus einer Hand kommen — App ist die Klammer</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 18. FALLENMELDER                                        -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Hardware ① · Fallenmelder</div>
+          <h2>Tägliche Kontrollpflicht — automatisiert.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li><strong>Trapmaster</strong> — eSIM, wiederaufladbar, Gold-Standard</li>
+                <li><strong>MinkPolice</strong> — bewährt, batteriebetrieben</li>
+                <li><strong>CatchAlive</strong> — günstig, oft mit Jahres-Abo</li>
+              </ul>
+              <p class="text-small muted" style="margin-top: 0.5em;">
+                Push-Nachricht aufs Handy: „Falle fängisch" / „Fang" / „Störung".
+              </p>
+              <div class="card warning text-small" style="margin-top: 0.6em;">
+                <strong>Achtung Netzumstellung:</strong> 2G/3G werden abgeschaltet — neue Geräte brauchen <strong>4G / LTE-M / NB-IoT</strong>.
+              </div>
+            </div>
+            <div class="placeholder">
+              <div class="icon">📡</div>
+              <div>Foto: Fallenmelder-Modul auf einer Wieselfalle</div>
+              <div class="filename">assets/images/fallenmelder.jpg</div>
+            </div>
+          </div>
+          <div class="slide-footer">Fallenmelder</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Tierschutzgesetz: tägliche Kontrolle ist Pflicht — Melder macht das ökonomisch</li>
+              <li>Netzumstellung: wer jetzt kauft, muss 4G/LTE-M nehmen</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 19. DROHNEN / KITZRETTUNG                               -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Hardware ② · Drohnen</div>
+          <h2>Kitzrettung mit Wärmebild.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Multikopter mit Thermal-Kamera</li>
+                <li>Vor der Mahd: systematisches Abfliegen</li>
+                <li>Kitze, Junghasen werden im hohen Gras detektiert</li>
+                <li><strong>Förderung BMEL / LANUV NRW</strong>: bis zu 60 % Zuschuss</li>
+              </ul>
+              <div class="card success text-small" style="margin-top: 0.6em;">
+                <strong>Doppelnutzen:</strong> geförderte Drohnen dürfen oft auch zur ASP-Kadaversuche eingesetzt werden.
+              </div>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🚁</div>
+              <div>Foto: Drohne mit Wärmebild über Wiese, Kitz markiert</div>
+              <div class="filename">assets/images/drohne-kitz.jpg</div>
+            </div>
+          </div>
+          <div class="slide-footer">Drohnen</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Hohe Öffentlichkeits&shy;wirksamkeit — gut für die PR des Hegerings</li>
+              <li>Förderung erwähnen — Anträge oft im Frühsommer</li>
+              <li>Pointe: ein Hegering mit Drohne hat ein Argument bei Landwirten</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 20. WILDKAMERAS & KI                                    -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Hardware ③ · Wildkameras</div>
+          <h2>KI sortiert die Leerbilder.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Moderne Kameras (Spypoint, Seissiger u.a.) mit KI-Bilderkennung</li>
+                <li>Filtert „Leerbilder" (bewegte Äste) heraus</li>
+                <li>Klassifiziert Wildarten — Push: <em>„Rotte Sauen an Kirrung Süd"</em></li>
+                <li>Spart enorm Zeit bei der Bilddurchsicht</li>
+              </ul>
+            </div>
+            <div class="placeholder">
+              <div class="icon">📸</div>
+              <div>Screenshot: Push-Notification „Rotte Sauen erkannt"</div>
+              <div class="filename">assets/screenshots/wildkamera-ki.png</div>
+            </div>
+          </div>
+          <div class="slide-footer">Wildkameras</div>
+          <aside class="notes">
+            <strong>1 min</strong>
+            <ul>
+              <li>Aha-Moment: KI ist nicht nur Hype — sie löst ein konkretes Problem</li>
+              <li>Übergang: aber Vorsicht beim Datenschutz</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 21. DATENSCHUTZ KAMERAS                                 -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Recht trifft Hardware</div>
+          <h2>Wildkameras: der schmale Grat.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <p class="text-small">
+                <strong>LG Essen:</strong> zulässig, wenn drei Bedingungen erfüllt sind.
+              </p>
+              <ul class="text-small">
+                <li>Kameras <strong>nicht auf Wege</strong> richten</li>
+                <li><strong>Hinweisschilder</strong> in der Umgebung</li>
+                <li>Aufnahmen von Personen <strong>unverzüglich löschen</strong></li>
+              </ul>
+            </div>
+            <div class="card warning">
+              <h3>Wichtig</h3>
+              <p class="text-small">
+                Das „Haushalts&shy;urteil" greift im Wald <strong>nicht</strong>. Die DSGVO ist voll anwendbar — auch im Privatrevier.
+              </p>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 1em;">
+            Pflicht: Schilder „Videoüberwachung" + Verantwortlicher mit Kontakt.
+          </p>
+          <div class="slide-footer">Recht · Kameras</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Kein Trockenkurs — drei einfache Regeln</li>
+              <li>Klare Botschaft: Wildkameras dürft ihr — aber mit Schildern</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 22. PROJEKT-IDEEN HEGERING                              -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Für unseren Hegering</div>
+          <h2>Drei Projekt-Ideen.</h2>
+          <div class="cols-3" style="margin-top: 0.6em;">
+            <div class="card">
+              <div class="kicker">A</div>
+              <h3>Drohnen-Pool</h3>
+              <p class="text-small">Eine geförderte Drohne, geteilt im Hegering. Kitzrettung im Mai/Juni, ASP-Suche ganzjährig.</p>
+            </div>
+            <div class="card accent">
+              <div class="kicker gold">B</div>
+              <h3>App-Pilot im Vorstand</h3>
+              <p class="text-small">Vorstand testet MyHunt für ein Quartal. Erfahrungs&shy;bericht in der nächsten Versammlung.</p>
+            </div>
+            <div class="card">
+              <div class="kicker brown">C</div>
+              <h3>Generationen-Workshop</h3>
+              <p class="text-small">Jungjäger helfen Altjägern bei der Einrichtung. Zwei Stunden, ein Samstag.</p>
+            </div>
+          </div>
+          <div class="slide-footer">Hegering-Projekte</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Konkret werden — kein „man könnte mal"</li>
+              <li>Verbindlich machen: einer übernimmt jedes Projekt</li>
+              <li>Übergang: „Bevor wir das angehen — kurzer Recht-Block."</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- SEKTION 3: RECHT & SICHERHEIT                           -->
+        <!-- ====================================================== -->
+        <section class="slide-section">
+          <div class="phase-num">Phase 3 · 10 Minuten</div>
+          <h1>Recht &amp; Sicherheit.</h1>
+          <p class="lead">Was bedeutet Digitalisierung für Schießnachweis, Streckenmeldung, Nachtsichttechnik und Datenschutz?</p>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 23. SCHIESSNACHWEIS                                     -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">§ 17a LJG-NRW</div>
+          <h2>Der digitale Schießnachweis.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Pflicht für Bewegungsjagden in NRW</li>
+                <li>Apps wie <strong>„Mein Schießbuch"</strong> erfassen Training, Munition, Statistik</li>
+                <li>Aber: <strong>amtlicher Stempel</strong> bleibt vorerst auf Papier</li>
+                <li>LJV arbeitet an digitaler Jäger-ID — Stand 2025: noch nicht verbindlich</li>
+              </ul>
+            </div>
+            <div class="card accent">
+              <h3>Empfehlung</h3>
+              <p class="text-small">
+                <strong>App ja</strong> für persönliches Trainings&shy;tagebuch und Leistungsanalyse.<br>
+                <strong>Papier ja</strong> für die Kontrolle durch Polizei oder Jagdleiter.
+              </p>
+            </div>
+          </div>
+          <div class="slide-footer">Schießnachweis</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Nicht zu viel versprechen — das digitale Heft ersetzt das Papier <em>noch nicht</em></li>
+              <li>Aber: persönliche Auswertung ist schon heute wertvoll</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 24. DIWIMA                                              -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Diwima · Digitale Wildmarke</div>
+          <h2>Behörden gehen digital.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Wildmarke mit QR / NFC-Code am Stück</li>
+                <li>Erfassung am Erlegerort über Diwima-App</li>
+                <li>Daten direkt an UJB &amp; Veterinäramt (Trichinenprobe)</li>
+                <li>In Pilot-Kreisen: <strong>Olpe, Oberberg</strong></li>
+              </ul>
+              <blockquote class="text-small">
+                Es ist nur eine Frage der Zeit, bis das landesweit kommt — getrieben durch ASP-Bekämpfung.
+              </blockquote>
+            </div>
+            <div class="placeholder">
+              <div class="icon">🏷️</div>
+              <div>Foto: Wildmarke mit QR-Code am Stück Sauenwild</div>
+              <div class="filename">assets/images/diwima-marke.jpg</div>
+            </div>
+          </div>
+          <div class="slide-footer">Diwima</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Wichtig: <em>nicht heute Pflicht in Bonn</em>, aber kommt</li>
+              <li>Botschaft: wer jetzt digital dokumentiert, hat keinen Bruch beim Umstieg</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 25. LJG-NRW 2025                                        -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">LJG-NRW · gültig seit 01.04.2025</div>
+          <h2>Nachtsichttechnik dokumentieren.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div>
+              <ul class="text-small">
+                <li>Nachtsicht-Vorsatzgeräte &amp; künstliche Lichtquellen für Schwarzwild erlaubt (unter Auflagen)</li>
+                <li>Teilweise auch für Raubwild</li>
+                <li>Einsatz <strong>dokumentations&shy;pflichtig</strong></li>
+              </ul>
+            </div>
+            <div class="card success">
+              <h3>Apps helfen hier konkret</h3>
+              <p class="text-small">
+                Tagebuch-Eintrag in MyHunt:<br>
+                <em>„Einsatz Nachtsicht an Kirrung Süd, 23:42 Uhr, Wind W"</em><br>
+                Damit habt ihr eine saubere Spur bei einer Kontrolle.
+              </p>
+            </div>
+          </div>
+          <div class="slide-footer">LJG-NRW 2025</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Punkt: App schützt euch — nicht nur Komfort, sondern Rechtssicherheit</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 26. DATENSCHUTZ DSGVO                                   -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">DSGVO</div>
+          <h2>Wo liegen meine Daten?</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div class="card success">
+              <h3>Server in DE / EU</h3>
+              <p class="text-small">
+                MyHunt, Revierwelt, Diwima — DSGVO-konform.<br>
+                Kein Zugriff durch fremde Behörden.
+              </p>
+            </div>
+            <div class="card warning">
+              <h3>Server in den USA</h3>
+              <p class="text-small">
+                HuntStand u.a. — Patriot Act greift. US-Behörden können bei den Anbietern Daten anfordern.
+              </p>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 1em;">
+            Bei der Wahl der App: <strong style="color: var(--c-loden);">Server-Standort ist ein Auswahlkriterium</strong>, nicht nur die Funktion.
+          </p>
+          <div class="slide-footer">Datenschutz</div>
+          <aside class="notes">
+            <strong>1.5 min</strong>
+            <ul>
+              <li>Diese Folie nicht überspringen — viele werden danach fragen</li>
+              <li>Klare Position: deutsche Anbieter bevorzugen</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 27. ARGUMENTATIONS-HILFE                                -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Vier Einwände — vier Antworten</div>
+          <h2>Argumentations-Hilfe.</h2>
+          <div class="cols-2" style="margin-top: 0.4em;">
+            <div class="card">
+              <h3>„Ich will im Wald meine Ruhe."</h3>
+              <p class="text-small">App ist Werkzeug für <em>vor</em> und <em>nach</em> der Jagd. Auf der Kanzel bleibt das Handy in der Tasche.</p>
+            </div>
+            <div class="card">
+              <h3>„Sieht die Behörde meine Strecken?"</h3>
+              <p class="text-small">Nein. MyHunt ist privat. Keine automatische Übermittlung. Eure Daten — DSGVO geschützt.</p>
+            </div>
+            <div class="card">
+              <h3>„Früher ging's auch ohne."</h3>
+              <p class="text-small">Früher gab es keine ASP, weniger Wildschaden, weniger Doku-Pflicht. Die Anforderungen sind gestiegen.</p>
+            </div>
+            <div class="card">
+              <h3>„Was bei Funklöchern?"</h3>
+              <p class="text-small">Offline-Karten. Eintragungen werden später synchronisiert. Funktioniert zuverlässig.</p>
+            </div>
+          </div>
+          <div class="slide-footer">FAQ</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Diese Einwände kommen <em>garantiert</em> in der Diskussion</li>
+              <li>Antworten kurz halten — nicht bekehren</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- SEKTION 4: FAZIT                                        -->
+        <!-- ====================================================== -->
+        <section class="slide-section">
+          <div class="phase-num">Phase 4 · 5 Minuten</div>
+          <h1>Fazit &amp; konkrete Schritte.</h1>
+          <p class="lead">Was nehmen wir mit aus diesem Vortrag — und was machen wir nächste Woche damit?</p>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 28. KERNBOTSCHAFT                                       -->
+        <!-- ====================================================== -->
+        <section class="slide-content center">
+          <div class="eyebrow center">Kernbotschaft</div>
+          <h2 style="border: none; margin: 0.5em auto;">&nbsp;</h2>
+          <div class="thesis" style="font-size: 1.6em; max-width: 24em;">
+            Technik ersetzt nicht das jagdliche Handwerk —<br>
+            sie professionalisiert das Management drumherum.
+          </div>
+          <p class="text-small muted" style="margin-top: 1.5em;">
+            Bessere Planung. Mehr Sicherheit. Rechts&shy;sicherheit.<br>
+            Weniger Papierkrieg. Mehr Zeit im Revier.
+          </p>
+          <div class="slide-footer">Fazit</div>
+          <aside class="notes">
+            <strong>1 min · Kernsatz</strong>
+            <ul>
+              <li>Kernsatz langsam vorlesen — Pause</li>
+              <li>Hier liegt der Wert der ganzen Stunde</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 29. KONKRETE SCHRITTE                                   -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Drei Schritte für den Hegering Bonn</div>
+          <h2>Was machen wir nächste Woche?</h2>
+          <div class="cols-3" style="margin-top: 0.6em;">
+            <div class="card success">
+              <div class="kicker">①</div>
+              <h3>Pilot im Vorstand</h3>
+              <p class="text-small">Drei Monate MyHunt im Vorstand testen. Verantwortlich: <em>[Name]</em></p>
+            </div>
+            <div class="card accent">
+              <div class="kicker gold">②</div>
+              <h3>Workshop „Generationenhilfe"</h3>
+              <p class="text-small">Jungjäger schulen Altjäger an einem Samstag. Datum: <em>[…]</em></p>
+            </div>
+            <div class="card">
+              <div class="kicker brown">③</div>
+              <h3>Leuchtturm-Drückjagd</h3>
+              <p class="text-small">Nächste revier&shy;übergreifende Drückjagd voll digital — mit Auswertung.</p>
+            </div>
+          </div>
+          <p class="text-small muted center" style="margin-top: 1.2em;">
+            Wer ist dabei?
+          </p>
+          <div class="slide-footer">Nächste Schritte</div>
+          <aside class="notes">
+            <strong>2 min</strong>
+            <ul>
+              <li>Mit Namen und Daten füllen — sonst bleibt's Theorie</li>
+              <li>„Wer ist dabei?" als ehrliche Einladung — Hände heben</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 30. Q&A                                                 -->
+        <!-- ====================================================== -->
+        <section class="slide-title">
+          <div class="meta">Vielen Dank</div>
+          <div class="ornament"></div>
+          <h1>Fragen &amp; Diskussion</h1>
+          <h2 style="font-style: italic;">„Wer eine gute Idee hat — und keine Frage —<br>der hat noch nicht zugehört."</h2>
+          <div class="ornament"></div>
+          <div class="meta">[Kontakt · Mail · Hegering-Webseite]</div>
+          <aside class="notes">
+            <strong>10 min · Diskussion</strong>
+            <ul>
+              <li>Erste Frage selbst stellen, falls Stille: „Wer hat schon Erfahrung mit einer App?"</li>
+              <li>Hinweis auf Workshop-Anmeldung am Ausgang</li>
+              <li>Skepsis ernst nehmen — Argumentations-Hilfe (Folie 27) im Kopf haben</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 31. ANHANG: QUELLEN                                     -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Anhang</div>
+          <h2>Quellen &amp; Links.</h2>
+          <ul class="text-small">
+            <li><strong>MyHunt / Jagdgefährte:</strong> myhunt.com — Hunter &amp; Companion GmbH, München</li>
+            <li><strong>Revierwelt:</strong> revierwelt.de</li>
+            <li><strong>LJV NRW:</strong> ljv-nrw.de — Schießnachweis, LJG-NRW 2025</li>
+            <li><strong>Diwima:</strong> Pilotprojekt Kreis Olpe / Oberberg</li>
+            <li><strong>BMEL Drohnenförderung:</strong> ble.de — Antragsfristen Frühsommer</li>
+            <li><strong>LANUV NRW:</strong> lanuv.nrw.de — Förderprogramme Wildtierhilfe</li>
+            <li><strong>Trapmaster / MinkPolice / CatchAlive:</strong> Hersteller-Webseiten</li>
+            <li><strong>Urteil LG Essen:</strong> Wildkameras im Revier (Az. siehe ljv.de)</li>
+          </ul>
+          <div class="slide-footer">Quellen</div>
+          <aside class="notes">
+            <strong>Backup-Folie</strong>
+            <ul>
+              <li>Auf Nachfrage zeigen — sonst überspringen</li>
+              <li>Wird im Handout (PDF) mitgegeben</li>
+            </ul>
+          </aside>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 32. ANHANG: GLOSSAR                                     -->
+        <!-- ====================================================== -->
+        <section class="slide-content">
+          <div class="eyebrow">Anhang</div>
+          <h2>Glossar.</h2>
+          <div class="cols-2 text-small">
+            <div>
+              <p><strong>POI</strong> — Point of Interest, markierter Punkt auf der Karte (Hochsitz, Kirrung).</p>
+              <p><strong>KML / GPX</strong> — Datenformate für Geo-Daten (Reviergrenzen, Routen).</p>
+              <p><strong>NB-IoT / LTE-M</strong> — schmalbandige Mobilfunk-Standards für Sensoren.</p>
+              <p><strong>eSIM</strong> — fest verbaute SIM, kein Kartenwechsel nötig.</p>
+            </div>
+            <div>
+              <p><strong>Diwima</strong> — Digitale Wildmarke (NRW-Pilot).</p>
+              <p><strong>UJB</strong> — Untere Jagdbehörde.</p>
+              <p><strong>ASP</strong> — Afrikanische Schweinepest.</p>
+              <p><strong>DSGVO</strong> — Datenschutz-Grundverordnung der EU.</p>
+              <p><strong>LJG-NRW</strong> — Landesjagdgesetz NRW (Neufassung 01.04.2025).</p>
+            </div>
+          </div>
+          <div class="slide-footer">Glossar</div>
+          <aside class="notes">
+            <strong>Backup-Folie</strong>
+            <ul>
+              <li>Bei Nachfragen aufrufen</li>
+              <li>Im PDF-Handout enthalten</li>
+            </ul>
+          </aside>
+        </section>
+
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

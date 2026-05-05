@@ -1,0 +1,597 @@
+/* ==========================================================================
+   Theme: Jagdlich-traditionell (Loden, Eichenholz, Hirschhorn, Pergament)
+   ========================================================================== */
+
+@import "@fontsource/eb-garamond/400.css";
+@import "@fontsource/eb-garamond/500.css";
+@import "@fontsource/eb-garamond/700.css";
+@import "@fontsource/eb-garamond/800.css";
+@import "@fontsource/eb-garamond/400-italic.css";
+@import "@fontsource/eb-garamond/700-italic.css";
+@import "@fontsource/lora/400.css";
+@import "@fontsource/lora/600.css";
+@import "@fontsource/lora/400-italic.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+
+:root {
+  /* Farbpalette */
+  --c-loden: #3d4a2a;
+  --c-loden-dark: #2a331c;
+  --c-loden-light: #5a6a3f;
+  --c-eichenholz: #8b6f47;
+  --c-wildleder: #6b4f30;
+  --c-hirschhorn: #c9a961;
+  --c-hirschhorn-light: #e0c585;
+  --c-pergament: #f5f1e8;
+  --c-pergament-dark: #ebe4d2;
+  --c-text: #2a2620;
+  --c-text-soft: #4a4338;
+  --c-blut: #6b1d1d;
+
+  --font-headline: "EB Garamond", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Reveal.js Basis-Overrides
+   -------------------------------------------------------------------------- */
+.reveal {
+  font-family: var(--font-body);
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--c-text);
+  background: var(--c-pergament);
+}
+
+.reveal-viewport {
+  background-color: var(--c-pergament);
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(139, 111, 71, 0.06) 0, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(61, 74, 42, 0.05) 0, transparent 40%);
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal .slides section {
+  padding: 40px 60px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   Typografie
+   -------------------------------------------------------------------------- */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  font-family: var(--font-headline);
+  color: var(--c-loden);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  margin: 0 0 0.4em 0;
+}
+
+.reveal h1 {
+  font-size: 2.7em;
+  font-weight: 800;
+  letter-spacing: -0.005em;
+}
+
+.reveal h2 {
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.reveal h3 {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: var(--c-wildleder);
+}
+
+.reveal h4 {
+  font-size: 1.1em;
+  font-style: italic;
+  color: var(--c-eichenholz);
+  font-weight: 400;
+}
+
+.reveal p {
+  line-height: 1.55;
+  margin: 0 0 0.7em 0;
+}
+
+.reveal em {
+  color: var(--c-wildleder);
+  font-style: italic;
+}
+
+.reveal strong {
+  color: var(--c-loden-dark);
+  font-weight: 700;
+}
+
+.reveal a {
+  color: var(--c-loden);
+  text-decoration: underline;
+  text-decoration-color: var(--c-hirschhorn);
+  text-underline-offset: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Listen
+   -------------------------------------------------------------------------- */
+.reveal ul,
+.reveal ol {
+  display: block;
+  margin: 0.4em 0 0.4em 0;
+  line-height: 1.5;
+}
+
+.reveal ul {
+  list-style: none;
+  padding-left: 1.2em;
+}
+
+.reveal ul li {
+  position: relative;
+  margin-bottom: 0.45em;
+}
+
+.reveal ul li::before {
+  content: "";
+  position: absolute;
+  left: -1.2em;
+  top: 0.6em;
+  width: 0.5em;
+  height: 0.5em;
+  background: var(--c-hirschhorn);
+  border-radius: 50%;
+  transform: rotate(45deg);
+}
+
+.reveal ul li ul li::before {
+  background: transparent;
+  border: 1px solid var(--c-eichenholz);
+  width: 0.4em;
+  height: 0.4em;
+  border-radius: 0;
+  top: 0.7em;
+}
+
+/* --------------------------------------------------------------------------
+   Tabellen
+   -------------------------------------------------------------------------- */
+.reveal table {
+  font-family: var(--font-sans);
+  font-size: 0.7em;
+  border-collapse: collapse;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--c-eichenholz);
+}
+
+.reveal table th {
+  background: var(--c-loden);
+  color: var(--c-pergament);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5em 0.7em;
+  border: none;
+  letter-spacing: 0.02em;
+}
+
+.reveal table td {
+  padding: 0.5em 0.7em;
+  border-top: 1px solid var(--c-pergament-dark);
+  vertical-align: top;
+}
+
+.reveal table tbody tr:nth-child(even) {
+  background: rgba(201, 169, 97, 0.06);
+}
+
+.reveal table tbody tr:hover {
+  background: rgba(201, 169, 97, 0.12);
+}
+
+/* --------------------------------------------------------------------------
+   Slide-Layouts: Titel-Folie
+   -------------------------------------------------------------------------- */
+.slide-title {
+  text-align: center;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(61, 74, 42, 0.92) 0%, rgba(42, 51, 28, 0.96) 100%);
+  color: var(--c-pergament);
+  padding: 80px !important;
+}
+
+.slide-title::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'><g fill='none' stroke='%23c9a961' stroke-width='1' opacity='0.08'><path d='M50,50 Q200,20 350,80 T50,200 T350,320 T50,380'/><path d='M30,150 Q180,180 330,120 T30,300'/></g></svg>");
+  background-size: 400px 400px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.slide-title > * {
+  position: relative;
+  z-index: 1;
+}
+
+.slide-title h1 {
+  color: var(--c-pergament);
+  font-size: 2.3em;
+  max-width: 16em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  font-weight: 800;
+}
+
+.slide-title h2 {
+  color: var(--c-hirschhorn-light);
+  font-size: 1.1em;
+  font-weight: 400;
+  font-style: italic;
+  margin-top: 0.5em;
+}
+
+.slide-title .meta {
+  font-family: var(--font-sans);
+  font-size: 0.55em;
+  color: var(--c-hirschhorn);
+  margin-top: 2em;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* Byline: Name + Datum — Mixed Case, damit ß erhalten bleibt */
+.slide-title .meta.byline {
+  font-family: var(--font-headline);
+  font-size: 0.65em;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--c-hirschhorn-light);
+  margin-top: 1.2em;
+}
+
+.slide-title .ornament {
+  width: 120px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--c-hirschhorn), transparent);
+  margin: 1.2em auto;
+}
+
+/* --------------------------------------------------------------------------
+   Slide-Layouts: Sektions-Trenner
+   -------------------------------------------------------------------------- */
+.slide-section {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  background:
+    linear-gradient(135deg, var(--c-loden) 0%, var(--c-loden-dark) 100%);
+  color: var(--c-pergament);
+  padding: 80px 100px !important;
+}
+
+.slide-section .phase-num {
+  font-family: var(--font-sans);
+  font-size: 0.45em;
+  letter-spacing: 0.3em;
+  color: var(--c-hirschhorn);
+  text-transform: uppercase;
+  margin-bottom: 0.5em;
+}
+
+.slide-section h1 {
+  color: var(--c-pergament);
+  font-size: 2.7em;
+  border-left: 4px solid var(--c-hirschhorn);
+  padding-left: 0.6em;
+  font-weight: 800;
+}
+
+.slide-section .lead {
+  font-style: italic;
+  color: var(--c-hirschhorn-light);
+  font-size: 0.85em;
+  max-width: 22em;
+  margin-top: 1em;
+  padding-left: 1.4em;
+}
+
+/* --------------------------------------------------------------------------
+   Slide-Layouts: Standard-Folie mit Header
+   -------------------------------------------------------------------------- */
+.slide-content {
+  padding: 50px 70px !important;
+}
+
+.slide-content h2 {
+  border-bottom: 2px solid var(--c-hirschhorn);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.7em;
+  display: inline-block;
+  padding-right: 1.5em;
+}
+
+.slide-content h2::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 1px;
+  background: var(--c-eichenholz);
+  margin-top: 4px;
+  opacity: 0.5;
+}
+
+/* Eyebrow / Kicker über H2 */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.45em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--c-eichenholz);
+  margin-bottom: 0.4em;
+}
+
+/* --------------------------------------------------------------------------
+   Komponenten: Zwei-Spalten-Layout
+   -------------------------------------------------------------------------- */
+.cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5em;
+  align-items: start;
+}
+
+.cols-2-tight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+}
+
+.cols-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1em;
+}
+
+/* --------------------------------------------------------------------------
+   Komponenten: Karten / Boxen
+   -------------------------------------------------------------------------- */
+.card {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--c-eichenholz);
+  border-left: 4px solid var(--c-loden);
+  padding: 0.8em 1em;
+  border-radius: 2px;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--c-loden);
+  font-size: 0.95em;
+}
+
+.card.accent {
+  border-left-color: var(--c-hirschhorn);
+  background: rgba(201, 169, 97, 0.08);
+}
+
+.card.warning {
+  border-left-color: var(--c-blut);
+  background: rgba(107, 29, 29, 0.04);
+}
+
+.card.success {
+  border-left-color: var(--c-loden-light);
+  background: rgba(90, 106, 63, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   Pro / Contra
+   -------------------------------------------------------------------------- */
+.pro-contra {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+}
+
+.pro,
+.contra {
+  padding: 0.8em 1em;
+  border-radius: 2px;
+}
+
+.pro {
+  background: rgba(90, 106, 63, 0.1);
+  border-left: 4px solid var(--c-loden-light);
+}
+
+.contra {
+  background: rgba(107, 29, 29, 0.06);
+  border-left: 4px solid var(--c-blut);
+}
+
+.pro h3,
+.contra h3 {
+  font-size: 0.85em;
+  margin-top: 0;
+  font-family: var(--font-sans);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pro h3 { color: var(--c-loden-dark); }
+.contra h3 { color: var(--c-blut); }
+
+/* --------------------------------------------------------------------------
+   Hervorhebungen / Zitate
+   -------------------------------------------------------------------------- */
+.reveal blockquote {
+  background: transparent;
+  border: none;
+  border-left: 4px solid var(--c-hirschhorn);
+  padding: 0.3em 0 0.3em 1em;
+  font-family: var(--font-headline);
+  font-style: italic;
+  font-size: 1.2em;
+  color: var(--c-text-soft);
+  box-shadow: none;
+  width: auto;
+  margin: 0.6em 0;
+}
+
+.thesis {
+  font-family: var(--font-headline);
+  font-style: italic;
+  font-size: 1.4em;
+  color: var(--c-loden-dark);
+  text-align: center;
+  padding: 0.8em 1.5em;
+  border-top: 1px solid var(--c-hirschhorn);
+  border-bottom: 1px solid var(--c-hirschhorn);
+  margin: 1em auto;
+  max-width: 22em;
+}
+
+.kicker {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.6em;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-pergament);
+  background: var(--c-loden);
+  padding: 0.3em 0.8em;
+  border-radius: 2px;
+  margin-bottom: 0.5em;
+}
+
+.kicker.gold { background: var(--c-hirschhorn); color: var(--c-text); }
+.kicker.brown { background: var(--c-eichenholz); }
+
+/* --------------------------------------------------------------------------
+   Bild-Platzhalter
+   -------------------------------------------------------------------------- */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background:
+    repeating-linear-gradient(45deg,
+      rgba(139, 111, 71, 0.05) 0,
+      rgba(139, 111, 71, 0.05) 12px,
+      rgba(139, 111, 71, 0.1) 12px,
+      rgba(139, 111, 71, 0.1) 24px);
+  border: 2px dashed var(--c-eichenholz);
+  color: var(--c-wildleder);
+  font-family: var(--font-sans);
+  font-size: 0.7em;
+  padding: 1.5em;
+  border-radius: 4px;
+  min-height: 280px;
+}
+
+.placeholder .icon {
+  font-size: 2em;
+  margin-bottom: 0.4em;
+  opacity: 0.6;
+}
+
+.placeholder .filename {
+  font-family: monospace;
+  font-size: 0.75em;
+  color: var(--c-loden);
+  margin-top: 0.5em;
+}
+
+/* --------------------------------------------------------------------------
+   Footer / Seitenzahl
+   -------------------------------------------------------------------------- */
+.reveal .slide-number {
+  background: transparent;
+  color: var(--c-eichenholz);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  bottom: 16px;
+  right: 24px;
+}
+
+/* Footer-Element pro Folie (außer title/section) */
+.slide-footer {
+  position: absolute;
+  bottom: 18px;
+  left: 70px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--c-eichenholz);
+  text-transform: uppercase;
+}
+
+.slide-footer::before {
+  content: "❧ ";
+  color: var(--c-hirschhorn);
+}
+
+/* --------------------------------------------------------------------------
+   Progress-Bar
+   -------------------------------------------------------------------------- */
+.reveal .progress {
+  background: rgba(139, 111, 71, 0.2);
+  color: var(--c-hirschhorn);
+  height: 4px;
+}
+
+.reveal .progress span {
+  background: var(--c-hirschhorn);
+}
+
+/* --------------------------------------------------------------------------
+   Controls
+   -------------------------------------------------------------------------- */
+.reveal .controls {
+  color: var(--c-loden);
+}
+
+/* --------------------------------------------------------------------------
+   Utility
+   -------------------------------------------------------------------------- */
+.text-small { font-size: 0.8em; }
+.text-tiny  { font-size: 0.65em; }
+.muted      { color: var(--c-text-soft); }
+.center     { text-align: center; }
+.tag        {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.6em;
+  background: var(--c-pergament-dark);
+  color: var(--c-wildleder);
+  padding: 0.15em 0.6em;
+  border-radius: 999px;
+  margin-right: 0.3em;
+  letter-spacing: 0.03em;
+}
+.tag.gold   { background: var(--c-hirschhorn); color: var(--c-text); }
+.tag.green  { background: var(--c-loden); color: var(--c-pergament); }
+.tag.red    { background: var(--c-blut); color: var(--c-pergament); }

@@ -1,0 +1,19 @@
+/* PDF / Print-spezifische Anpassungen */
+
+@media print {
+  .slide-footer {
+    color: #5a5a5a;
+  }
+
+  .reveal .progress {
+    display: none;
+  }
+}
+
+/* Reveal print-pdf mode */
+.print-pdf .slide-title,
+.print-pdf .slide-section {
+  background: var(--c-loden) !important;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
