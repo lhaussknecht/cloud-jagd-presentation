@@ -526,6 +526,155 @@
 }
 
 /* --------------------------------------------------------------------------
+   Ökosystem-Sammelfolie · 2x2 Grid mit kompakten Karten
+   -------------------------------------------------------------------------- */
+.ecosystem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 0.7em;
+  margin-top: 0.5em;
+}
+
+.ecosystem-grid .card {
+  padding: 0.6em 0.85em;
+}
+
+.ecosystem-grid .card h3 {
+  margin: 0 0 0.2em 0;
+  font-size: 0.85em;
+}
+
+.ecosystem-grid .card p {
+  margin: 0 0 0.3em 0;
+  line-height: 1.35;
+}
+
+.ecosystem-grid .card p:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Slide-Layout: Rabattcode (Highlight-Folie)
+   -------------------------------------------------------------------------- */
+.slide-rabatt {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px 70px !important;
+  background:
+    linear-gradient(135deg, var(--c-pergament) 0%, var(--c-pergament-dark) 100%);
+}
+
+.slide-rabatt::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(201, 169, 97, 0.18) 0, transparent 50%),
+    radial-gradient(circle at 20% 80%, rgba(61, 74, 42, 0.10) 0, transparent 50%);
+  pointer-events: none;
+}
+
+.slide-rabatt > * {
+  position: relative;
+  z-index: 1;
+}
+
+.slide-rabatt h2 {
+  margin-bottom: 0;
+  border: none;
+  padding-bottom: 0;
+}
+
+.slide-rabatt h2::after {
+  display: none;
+}
+
+.rabatt-header {
+  margin-bottom: 0.6em;
+}
+
+.rabatt-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.2em;
+  margin: 0.4em 0 0.8em 0;
+  align-items: stretch;
+}
+
+.rabatt-code-card {
+  background: linear-gradient(135deg, var(--c-loden-dark) 0%, var(--c-loden) 100%);
+  color: var(--c-pergament);
+  border: 1px solid var(--c-hirschhorn);
+  border-radius: 4px;
+  padding: 1em 1.4em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(42, 51, 28, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.rabatt-code-card::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--c-hirschhorn), transparent);
+}
+
+.rabatt-code-label {
+  font-family: var(--font-sans);
+  font-size: 0.5em;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--c-hirschhorn);
+  margin-bottom: 0.3em;
+}
+
+.rabatt-code {
+  font-family: "Courier New", "SF Mono", monospace;
+  font-size: 2em;
+  font-weight: 700;
+  color: var(--c-hirschhorn-light);
+  letter-spacing: 0.1em;
+  line-height: 1.1;
+  padding: 0.2em 0;
+  border-top: 1px dashed rgba(201, 169, 97, 0.4);
+  border-bottom: 1px dashed rgba(201, 169, 97, 0.4);
+  margin: 0.2em 0;
+  text-align: center;
+}
+
+.rabatt-code-meta {
+  font-family: var(--font-sans);
+  font-size: 0.5em;
+  letter-spacing: 0.05em;
+  color: var(--c-hirschhorn);
+  margin-top: 0.4em;
+  opacity: 0.85;
+}
+
+.rabatt-qr {
+  min-height: 0;
+  padding: 0.8em;
+}
+
+.rabatt-conditions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+}
+
+.rabatt-conditions .card {
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
    Footer / Seitenzahl
    -------------------------------------------------------------------------- */
 .reveal .slide-number {
