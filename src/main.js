@@ -26,16 +26,28 @@ function activatePlaceholders() {
 
     const probe = new Image();
     probe.onload = () => {
+      const isPortrait = probe.naturalHeight > probe.naturalWidth;
+
       const img = document.createElement('img');
       img.src = filename;
       img.alt = '';
       img.className = 'placeholder-image';
 
-      // Carry over original layout intent (large/min-height) by reusing styles
       const orig = placeholder.getAttribute('style') || '';
-      if (orig) img.setAttribute('style', orig);
 
-      placeholder.replaceWith(img);
+      if (isPortrait) {
+        // Smartphone-Screenshots: in dezentem Phone-Frame zentrieren
+        const frame = document.createElement('div');
+        frame.className = 'phone-frame';
+        if (orig) frame.setAttribute('style', orig);
+        img.classList.add('placeholder-image--portrait');
+        frame.appendChild(img);
+        placeholder.replaceWith(frame);
+      } else {
+        // Landscape / Diagramme: Container wie bisher füllen
+        if (orig) img.setAttribute('style', orig);
+        placeholder.replaceWith(img);
+      }
     };
     probe.onerror = () => { /* keep placeholder */ };
     probe.src = filename;
