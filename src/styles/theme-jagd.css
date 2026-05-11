@@ -588,6 +588,31 @@
   object-fit: contain;
 }
 
+/* Zwei Phone-Frames nebeneinander (z.B. zwei zusammengehörige Screenshots) */
+.phone-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+  align-items: start;
+  justify-items: center;
+}
+
+.phone-pair .placeholder {
+  width: 100%;
+  min-height: 220px;
+}
+
+.phone-pair .phone-frame {
+  max-width: 170px;
+  padding: 6px;
+  border-radius: 22px;
+}
+
+.phone-pair .phone-frame .placeholder-image--portrait {
+  border-radius: 16px;
+  max-height: 420px;
+}
+
 /* --------------------------------------------------------------------------
    Ökosystem-Sammelfolie · 2x2 Grid mit kompakten Karten
    -------------------------------------------------------------------------- */
